@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start FlowDay Full-Stack (API + React)",
+      "type": "shell",
+      "command": "npm run dev",
+      "isBackground": true,
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Run Scheduler Unit Tests",
+      "type": "shell",
+      "command": "npm test",
+      "group": "test"
+    }
+  ]
+}
